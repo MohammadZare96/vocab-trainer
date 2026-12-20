@@ -9,13 +9,5 @@ Create a file in `decks/` that calls `window.VOCAB_DECKS.push({id, title, words,
 
 Progress is separate for each deck and stored in the browser. Moving to a different file or URL may change the storage location. Export the backup from the old version and import it with the original Book 3 deck selected.
 
-## Optional Google Sheets sync
 
-The app works offline by default. To sync progress between devices without storing a service credential in the browser:
-
-1. Create a Google Sheet.
-2. Open **Extensions → Apps Script**, paste `google-apps-script/Code.gs`, then set a Script Property named `SHEET_ID` to the Sheet ID.
-3. Deploy the script as a **Web app**, execute as **User accessing the web app**, and restrict access to users in your Google account/domain as appropriate. Copy the deployed `https://script.google.com/macros/s/.../exec` URL into `sheets-config.js`.
-4. Open Settings in the app and use the Google Sheets buttons. The Apps Script uses the signed-in Google email as the row owner and stores only the deck state in the Sheet.
-
-Important: Google Apps Script Web Apps can have browser CORS/redirect limitations when called from a GitHub Pages origin. If fetch is blocked, use the built-in JSON backup, or move the backend to Firebase/Supabase/Cloud Run with proper CORS and OAuth. Do not put a service-account key or OAuth client secret in this public repository.
+Progress is stored locally in the browser. Use Settings → Download backup and Upload backup to move progress between devices or browsers. No account or server is required.
