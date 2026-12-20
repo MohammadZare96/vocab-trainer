@@ -47,7 +47,8 @@
     const u=await user(); if(u){ const s=state(), key=JSON.stringify(s); if(key!==lastUploaded) await upload(true); }
     setInterval(async()=>{ const u=await user(), s=state(); if(u&&s){const k=JSON.stringify(s); if(k!==lastUploaded) await upload(true);}},5000);
   }
-  const obs=new MutationObserver(()=>{ if(document.querySelector("#app") && document.querySelector("#nav")?.querySelector('[data-nav="settings"]')?.classList.contains("active")) renderCloud(); });
+  let lastSettings=false;
+  const obs=new MutationObserver(()=>{ const on=!!document.querySelector("#nav")?.querySelector('[data-nav="settings"]')?.classList.contains("active"); if(on&&!lastSettings) renderCloud(); lastSettings=on; });
   obs.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:["class"]});
   window.VocabCloudSync={login,logout,upload,download,configured};
   boot();
