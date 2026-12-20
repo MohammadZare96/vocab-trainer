@@ -1,34 +1,96 @@
 window.VOCAB_DECKS.push({
   "id": "essential-words-3",
-  "title": "4000 Essential English Words 3 · Units 1–16",
+  "title": "4000 Essential English Words 3 · Units 1–30",
   "plan": [
     [
-      1,
-      2,
+      1
+    ],
+    [
+      2
+    ],
+    [
       3
     ],
     [
-      4,
-      5,
+      4
+    ],
+    [
+      5
+    ],
+    [
       6
     ],
     [
-      7,
-      8,
+      7
+    ],
+    [
+      8
+    ],
+    [
       9
     ],
     [
-      10,
-      11,
+      10
+    ],
+    [
+      11
+    ],
+    [
       12
     ],
     [
-      13,
+      13
+    ],
+    [
       14
     ],
     [
-      15,
+      15
+    ],
+    [
       16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24
+    ],
+    [
+      25
+    ],
+    [
+      26
+    ],
+    [
+      27
+    ],
+    [
+      28
+    ],
+    [
+      29
+    ],
+    [
+      30
     ],
     []
   ],
@@ -2298,6 +2360,2246 @@ window.VOCAB_DECKS.push({
       "word": "tidy",
       "fa": "مرتب، تمیز",
       "en": "A tidy place or person is clean and in order."
+    },
+    {
+      "word": "affection",
+      "en": "Amanda hasa lot of affection for her little sister, Sarah.",
+      "example": "agency [eidzensi)",
+      "unit": 17,
+      "id": "17-1",
+      "fa": "Amanda hasa lot of affection for her little sister, Sarah."
+    },
+    {
+      "word": "agency",
+      "en": "| went to a travel agency to help me arrange a flight home.",
+      "example": "ash [ej",
+      "unit": 17,
+      "id": "17-2",
+      "fa": "| went to a travel agency to help me arrange a flight home."
+    },
+    {
+      "word": "ash",
+      "en": "The end of his cigar was full of ashes.",
+      "example": "© confine {kantain)",
+      "unit": 17,
+      "id": "17-3",
+      "fa": "The end of his cigar was full of ashes."
+    },
+    {
+      "word": "confine",
+      "en": "The elephant is confined to a cage in the zoo.",
+      "example": "dismiss (dismis}",
+      "unit": 17,
+      "id": "17-4",
+      "fa": "The elephant is confined to a cage in the zoo."
+    },
+    {
+      "word": "dismiss",
+      "en": "He quickly dismissed my idea about the new project.",
+      "example": "© erupt firiot)",
+      "unit": 17,
+      "id": "17-5",
+      "fa": "He quickly dismissed my idea about the new project."
+    },
+    {
+      "word": "erupt",
+      "en": "The volcano erupted for the first time in ten years.",
+      "example": "© fate (eit)",
+      "unit": 17,
+      "id": "17-6",
+      "fa": "The volcano erupted for the first time in ten years."
+    },
+    {
+      "word": "fate",
+      "en": "Some people believe that the lines on a person's hand can tell his or her fate.",
+      "example": "lava (ié:ve}",
+      "unit": 17,
+      "id": "17-7",
+      "fa": "Some people believe that the lines on a person's hand can tell his or her fate."
+    },
+    {
+      "word": "lava",
+      "en": "The red-hot lava poured from the volcano.",
+      "example": "~) miserable [mizerebal]",
+      "unit": 17,
+      "id": "17-8",
+      "fa": "The red-hot lava poured from the volcano."
+    },
+    {
+      "word": "miserable",
+      "en": "He was miserable after his dog died.",
+      "example": "| navigate [navegeit}",
+      "unit": 17,
+      "id": "17-9",
+      "fa": "He was miserable after his dog died."
+    },
+    {
+      "word": "navigate",
+      "en": "She navigated the ship across the ocean.",
+      "example": "OV Track 17-1 originate [aridganéit]",
+      "unit": 17,
+      "id": "17-10",
+      "fa": "She navigated the ship across the ocean."
+    },
+    {
+      "word": "originate",
+      "en": "The idea of democracy originated in Ancient Greece.",
+      "example": "remainder [riméinda:r]",
+      "unit": 17,
+      "id": "17-11",
+      "fa": "The idea of democracy originated in Ancient Greece."
+    },
+    {
+      "word": "remainder",
+      "en": "He took a bite of the apple and then gave me the remainder of it.",
+      "example": "retrieve [ritri:vj",
+      "unit": 17,
+      "id": "17-12",
+      "fa": "He took a bite of the apple and then gave me the remainder of it."
+    },
+    {
+      "word": "retrieve",
+      "en": "She retrieved her mail from the mailbox.",
+      "example": "shallow jou]",
+      "unit": 17,
+      "id": "17-13",
+      "fa": "She retrieved her mail from the mailbox."
+    },
+    {
+      "word": "shallow",
+      "en": "The kids were playing in the shallow water.",
+      "example": "slope (sioup]",
+      "unit": 17,
+      "id": "17-14",
+      "fa": "The kids were playing in the shallow water."
+    },
+    {
+      "word": "slope",
+      "en": "The slope to the top of the mountain was very steep.",
+      "example": "| Span [spzn]",
+      "unit": 17,
+      "id": "17-15",
+      "fa": "The slope to the top of the mountain was very steep."
+    },
+    {
+      "word": "span",
+      "en": "His work at the bakery has spanned twenty years.",
+      "example": "} superstition (si:perstifan)",
+      "unit": 17,
+      "id": "17-16",
+      "fa": "His work at the bakery has spanned twenty years."
+    },
+    {
+      "word": "superstition",
+      "en": "It is a superstition that Friday the 13\" is an unlucky day.",
+      "example": "sympathy (simpeéi]",
+      "unit": 17,
+      "id": "17-17",
+      "fa": "It is a superstition that Friday the 13\" is an unlucky day."
+    },
+    {
+      "word": "sympathy",
+      "en": "| felt sympathy for my sister, so | got her a balloon to cheer her up.",
+      "example": "vibrate [vaibreit]",
+      "unit": 17,
+      "id": "17-18",
+      "fa": "| felt sympathy for my sister, so | got her a balloon to cheer her up."
+    },
+    {
+      "word": "vibrate",
+      "en": "The machine made his whole body vibrate as he broke up the ground.",
+      "example": "wander (wande:r]",
+      "unit": 17,
+      "id": "17-19",
+      "fa": "The machine made his whole body vibrate as he broke up the ground."
+    },
+    {
+      "word": "wander",
+      "en": "The boys like to wander in the woods and look at birds.",
+      "example": "WORD LIST () @rMOF [a:rmar)",
+      "unit": 17,
+      "id": "17-20",
+      "fa": "The boys like to wander in the woods and look at birds."
+    },
+    {
+      "word": "armor",
+      "en": "The soldier wore armor to protect his body.",
+      "example": "| blaze (pieiz)",
+      "unit": 18,
+      "id": "18-1",
+      "fa": "The soldier wore armor to protect his body."
+    },
+    {
+      "word": "blaze",
+      "en": "The small fire soon blazed into a large, dangerous one.",
+      "example": "boom (bu:m)",
+      "unit": 18,
+      "id": "18-2",
+      "fa": "The small fire soon blazed into a large, dangerous one."
+    },
+    {
+      "word": "boom",
+      "en": "The firecrackers made a loud boom when they exploded.",
+      "example": "| Cliff (xin",
+      "unit": 18,
+      "id": "18-3",
+      "fa": "The firecrackers made a loud boom when they exploded."
+    },
+    {
+      "word": "cliff",
+      "en": "The wolf stood at the cliff and howled.",
+      "example": "flame {feim|",
+      "unit": 18,
+      "id": "18-4",
+      "fa": "The wolf stood at the cliff and howled."
+    },
+    {
+      "word": "flame",
+      "en": "The torch was filled with yellow and orange flames.",
+      "example": "independence {indipéndans)",
+      "unit": 18,
+      "id": "18-5",
+      "fa": "The torch was filled with yellow and orange flames."
+    },
+    {
+      "word": "independence",
+      "en": "After leaving home, Sophia had a great feeling of independence.",
+      "example": "invasion [invéizen|",
+      "unit": 18,
+      "id": "18-6",
+      "fa": "After leaving home, Sophia had a great feeling of independence."
+    },
+    {
+      "word": "invasion",
+      "en": "In Korea, walls were built around cities to protect them from invasions.",
+      "example": "knight {nait]",
+      "unit": 18,
+      "id": "18-7",
+      "fa": "In Korea, walls were built around cities to protect them from invasions."
+    },
+    {
+      "word": "knight",
+      "en": "He was the best soldier, so the king made him a knight.",
+      "example": "lightning (i2itnin)",
+      "unit": 18,
+      "id": "18-8",
+      "fa": "He was the best soldier, so the king made him a knight."
+    },
+    {
+      "word": "lightning",
+      "en": "The lightning flashed above the water.",
+      "example": "rebel (reba!)",
+      "unit": 18,
+      "id": "18-9",
+      "fa": "The lightning flashed above the water."
+    },
+    {
+      "word": "rebel",
+      "en": "The rebel was angry about the government's unfair polices",
+      "example": "OV Track 18-1 retreat [ritri:t)",
+      "unit": 18,
+      "id": "18-10",
+      "fa": "The rebel was angry about the government's unfair polices"
+    },
+    {
+      "word": "retreat",
+      "en": "The army retreated because they were losing the battle.",
+      "example": "revolution (révolu:an)",
+      "unit": 18,
+      "id": "18-11",
+      "fa": "The army retreated because they were losing the battle."
+    },
+    {
+      "word": "revolution",
+      "en": "The revolution in Russia led to the creation of the Soviet Union.",
+      "example": "Spear [spia:r]",
+      "unit": 18,
+      "id": "18-12",
+      "fa": "The revolution in Russia led to the creation of the Soviet Union."
+    },
+    {
+      "word": "spear",
+      "en": "The soldier was holding a spear in his hand.",
+      "example": "steep [sti:p)",
+      "unit": 18,
+      "id": "18-13",
+      "fa": "The soldier was holding a spear in his hand."
+    },
+    {
+      "word": "steep",
+      "en": "He rode his bike up the steep hill to reach the top.",
+      "example": "SUMMiIt [sAmnit}",
+      "unit": 18,
+      "id": "18-14",
+      "fa": "He rode his bike up the steep hill to reach the top."
+    },
+    {
+      "word": "summit",
+      "en": "Snow covered the summit of the mountain even during the summer.",
+      "example": "thunder (ender)",
+      "unit": 18,
+      "id": "18-15",
+      "fa": "Snow covered the summit of the mountain even during the summer."
+    },
+    {
+      "word": "thunder",
+      "en": "The sound of the thunder startled me.",
+      "example": "troops (tru:ps}",
+      "unit": 18,
+      "id": "18-16",
+      "fa": "The sound of the thunder startled me."
+    },
+    {
+      "word": "troops",
+      "en": "The troops were all prepared to go into battle.",
+      "example": "warrior (wé:riar]",
+      "unit": 18,
+      "id": "18-17",
+      "fa": "The troops were all prepared to go into battle."
+    },
+    {
+      "word": "warrior",
+      "en": "The samurai were some of the most skilled warriors in the ancient world",
+      "example": "withdraw |wisars:)",
+      "unit": 18,
+      "id": "18-18",
+      "fa": "The samurai were some of the most skilled warriors in the ancient world"
+    },
+    {
+      "word": "withdraw",
+      "en": "After losing the battle, the enemy withdrew back to its own country.",
+      "example": "| yield jji1cj",
+      "unit": 18,
+      "id": "18-19",
+      "fa": "After losing the battle, the enemy withdrew back to its own country."
+    },
+    {
+      "word": "yield",
+      "en": "He had to yield his turn because he was in checkmate.",
+      "example": "WORD LIST bench bent)",
+      "unit": 18,
+      "id": "18-20",
+      "fa": "He had to yield his turn because he was in checkmate."
+    },
+    {
+      "word": "bench",
+      "en": "Most parks have benches for people to relax upon.",
+      "example": "daisy (déizi)",
+      "unit": 19,
+      "id": "19-1",
+      "fa": "Most parks have benches for people to relax upon."
+    },
+    {
+      "word": "daisy",
+      "en": "There were a few daisies growing in the field.",
+      "example": "dispute (dispju:t]",
+      "unit": 19,
+      "id": "19-2",
+      "fa": "There were a few daisies growing in the field."
+    },
+    {
+      "word": "dispute",
+      "en": "Karen and Brian often have disputes about silly things.",
+      "example": ") empty [émpti]",
+      "unit": 19,
+      "id": "19-3",
+      "fa": "Karen and Brian often have disputes about silly things."
+    },
+    {
+      "word": "empty",
+      "en": "The teacher showed the students an empty bottle.",
+      "example": "horror (h3:rer]",
+      "unit": 19,
+      "id": "19-4",
+      "fa": "The teacher showed the students an empty bottle."
+    },
+    {
+      "word": "horror",
+      "en": "The audience screamed in horror when the ghost appeared in the movie.",
+      "example": "incident {insadont]",
+      "unit": 19,
+      "id": "19-5",
+      "fa": "The audience screamed in horror when the ghost appeared in the movie."
+    },
+    {
+      "word": "incident",
+      "en": "Mr. Wilson had an incident; he became sick and had to leave.",
+      "example": "mist [mist]",
+      "unit": 19,
+      "id": "19-6",
+      "fa": "Mr. Wilson had an incident; he became sick and had to leave."
+    },
+    {
+      "word": "mist",
+      "en": "The forest was covered with mist.",
+      "example": "object (abazikt)",
+      "unit": 19,
+      "id": "19-7",
+      "fa": "The forest was covered with mist."
+    },
+    {
+      "word": "object",
+      "en": "The shopping cart was filled with objects.",
+      "example": "orphan (5:rion",
+      "unit": 19,
+      "id": "19-8",
+      "fa": "The shopping cart was filled with objects."
+    },
+    {
+      "word": "orphan",
+      "en": "The orphan frequently cried during the night.",
+      "example": "plot (pict",
+      "unit": 19,
+      "id": "19-9",
+      "fa": "The orphan frequently cried during the night."
+    },
+    {
+      "word": "plot",
+      "en": "The group was plotting to ruin the company’s financial reports.",
+      "example": "OV Track 19-1 pregnant [prégnant]",
+      "unit": 19,
+      "id": "19-10",
+      "fa": "The group was plotting to ruin the company’s financial reports."
+    },
+    {
+      "word": "pregnant",
+      "en": "The pregnant woman was shopping for baby clothes.",
+      "example": "rage [reidz)",
+      "unit": 19,
+      "id": "19-11",
+      "fa": "The pregnant woman was shopping for baby clothes."
+    },
+    {
+      "word": "rage",
+      "en": "The chef was filled with rage when his helpers ruined the meal.",
+      "example": "revenge [rivénd3)",
+      "unit": 19,
+      "id": "19-12",
+      "fa": "The chef was filled with rage when his helpers ruined the meal."
+    },
+    {
+      "word": "revenge",
+      "en": "He broke his sister’s doll as revenge after she lost his favorite book.",
+      "example": "shame {eim)",
+      "unit": 19,
+      "id": "19-13",
+      "fa": "He broke his sister’s doll as revenge after she lost his favorite book."
+    },
+    {
+      "word": "shame",
+      "en": "The boy felt shame about misplacing his clothes.",
+      "example": ") sigh {sai]",
+      "unit": 19,
+      "id": "19-14",
+      "fa": "The boy felt shame about misplacing his clothes."
+    },
+    {
+      "word": "sigh",
+      "en": "Molly sighed when she looked at all the information she had to research.",
+      "example": "sneak {sni:k)",
+      "unit": 19,
+      "id": "19-15",
+      "fa": "Molly sighed when she looked at all the information she had to research."
+    },
+    {
+      "word": "sneak",
+      "en": "The thief snuck out of the house without anyone noticing him.",
+      "example": "Spare [spear]",
+      "unit": 19,
+      "id": "19-16",
+      "fa": "The thief snuck out of the house without anyone noticing him."
+    },
+    {
+      "word": "spare",
+      "en": "| wanted to help him but | couldn’t sparea tire.",
+      "example": "stem {stem}",
+      "unit": 19,
+      "id": "19-17",
+      "fa": "| wanted to help him but | couldn’t sparea tire."
+    },
+    {
+      "word": "stem",
+      "en": "The rose had a long thin stem.",
+      "example": "SUPPEF [sAper)",
+      "unit": 19,
+      "id": "19-18",
+      "fa": "The rose had a long thin stem."
+    },
+    {
+      "word": "supper",
+      "en": "We usually have supper around 6 o’clock at my house.",
+      "example": "tender [téndar)",
+      "unit": 19,
+      "id": "19-19",
+      "fa": "We usually have supper around 6 o’clock at my house."
+    },
+    {
+      "word": "tender",
+      "en": "The meat was so tender they didn’t need knives to cut it.",
+      "example": "beneath ppini-9)",
+      "unit": 19,
+      "id": "19-20",
+      "fa": "The meat was so tender they didn’t need knives to cut it."
+    },
+    {
+      "word": "beneath",
+      "en": "The largest part of an iceberg lies beneath the waterline.",
+      "example": "CUD [kab]",
+      "unit": 20,
+      "id": "20-1",
+      "fa": "The largest part of an iceberg lies beneath the waterline."
+    },
+    {
+      "word": "cub",
+      "en": "The lion cub was crying for its mother.",
+      "example": "dawn [do:n}",
+      "unit": 20,
+      "id": "20-2",
+      "fa": "The lion cub was crying for its mother."
+    },
+    {
+      "word": "dawn",
+      "en": "At dawn, the sun gently rose over the farm.",
+      "example": "dissatisfied (dissztistaid]",
+      "unit": 20,
+      "id": "20-3",
+      "fa": "At dawn, the sun gently rose over the farm."
+    },
+    {
+      "word": "dissatisfied",
+      "en": "| was dissatisfied with their decision to work on Sunday.",
+      "example": "ease [i:z)",
+      "unit": 20,
+      "id": "20-4",
+      "fa": "| was dissatisfied with their decision to work on Sunday."
+    },
+    {
+      "word": "ease",
+      "en": "The monkey climbed the tree with ease.",
+      "example": "| evident evident]",
+      "unit": 20,
+      "id": "20-5",
+      "fa": "The monkey climbed the tree with ease."
+    },
+    {
+      "word": "evident",
+      "en": "It was evident from the look on his face that he was unhappy.",
+      "example": "hail (heii)",
+      "unit": 20,
+      "id": "20-6",
+      "fa": "It was evident from the look on his face that he was unhappy."
+    },
+    {
+      "word": "hail",
+      "en": "The hail from the storm was the size of golf balls.",
+      "example": "howl (hau)",
+      "unit": 20,
+      "id": "20-7",
+      "fa": "The hail from the storm was the size of golf balls."
+    },
+    {
+      "word": "howl",
+      "en": "The wolf howled at the moon.",
+      "example": "leap [li:p]",
+      "unit": 20,
+      "id": "20-8",
+      "fa": "The wolf howled at the moon."
+    },
+    {
+      "word": "leap",
+      "en": "He had to leap over the gap to reach the other side of the hill.",
+      "example": "magnificent [maegnifasent]",
+      "unit": 20,
+      "id": "20-9",
+      "fa": "He had to leap over the gap to reach the other side of the hill."
+    },
+    {
+      "word": "magnificent",
+      "en": "The man gave his wife a pair of magnificent diamond earrings.",
+      "example": "c OV Track 20-1 necessity [nasesati]",
+      "unit": 20,
+      "id": "20-10",
+      "fa": "The man gave his wife a pair of magnificent diamond earrings."
+    },
+    {
+      "word": "necessity",
+      "en": "Fresh water is a necessity for life.",
+      "example": "outcome {autkim)",
+      "unit": 20,
+      "id": "20-11",
+      "fa": "Fresh water is a necessity for life."
+    },
+    {
+      "word": "outcome",
+      "en": "The outcome of his latest business plan was a complete failure.",
+      "example": "pile {pail",
+      "unit": 20,
+      "id": "20-12",
+      "fa": "The outcome of his latest business plan was a complete failure."
+    },
+    {
+      "word": "pile",
+      "en": "The pile of cups was beginning to lean.",
+      "example": "profound (prafaund)",
+      "unit": 20,
+      "id": "20-13",
+      "fa": "The pile of cups was beginning to lean."
+    },
+    {
+      "word": "profound",
+      "en": "For a young man, Jeremy has some profound thoughts.",
+      "example": "seize {si:z]",
+      "unit": 20,
+      "id": "20-14",
+      "fa": "For a young man, Jeremy has some profound thoughts."
+    },
+    {
+      "word": "seize",
+      "en": "The man seized as much money as he could before anyone could see him.",
+      "example": "SQUEEZE [skwi:z]",
+      "unit": 20,
+      "id": "20-15",
+      "fa": "The man seized as much money as he could before anyone could see him."
+    },
+    {
+      "word": "squeeze",
+      "en": "When Clara saw her cat, she squeezed it to her face.",
+      "example": "| SUPreMe [supri:m)",
+      "unit": 20,
+      "id": "20-16",
+      "fa": "When Clara saw her cat, she squeezed it to her face."
+    },
+    {
+      "word": "supreme",
+      "en": "The supreme officer was in charge of keeping the citizens calm.",
+      "example": "terrific {tarifix)",
+      "unit": 20,
+      "id": "20-17",
+      "fa": "The supreme officer was in charge of keeping the citizens calm."
+    },
+    {
+      "word": "terrific",
+      "en": "My youngest daughter is a terrific painter.",
+      "example": "trait [treit]",
+      "unit": 20,
+      "id": "20-18",
+      "fa": "My youngest daughter is a terrific painter."
+    },
+    {
+      "word": "trait",
+      "en": "One trait of Salvador’s personality is his cheerfulness.",
+      "example": "vital [vaitl]",
+      "unit": 20,
+      "id": "20-19",
+      "fa": "One trait of Salvador’s personality is his cheerfulness."
+    },
+    {
+      "word": "vital",
+      "en": "The heart is a vital organ.",
+      "example": "attack [etx]",
+      "unit": 20,
+      "id": "20-20",
+      "fa": "The heart is a vital organ."
+    },
+    {
+      "word": "attack",
+      "en": "She watched the lizard attack its prey.",
+      "example": "| breast [biest)",
+      "unit": 21,
+      "id": "21-1",
+      "fa": "She watched the lizard attack its prey."
+    },
+    {
+      "word": "breast",
+      "en": "She was diagnosed with breast cancer.",
+      "example": "Cancer [kénsar)",
+      "unit": 21,
+      "id": "21-2",
+      "fa": "She was diagnosed with breast cancer."
+    },
+    {
+      "word": "cancer",
+      "en": "He was a leading scientist in finding a cure for cancer.",
+      "example": "| CaNnCcerousS [kzénseras}",
+      "unit": 21,
+      "id": "21-3",
+      "fa": "He was a leading scientist in finding a cure for cancer."
+    },
+    {
+      "word": "cancerous",
+      "en": "The exam found cancerous cells in the patient’s blood.",
+      "example": "cell [sel)",
+      "unit": 21,
+      "id": "21-4",
+      "fa": "The exam found cancerous cells in the patient’s blood."
+    },
+    {
+      "word": "cell",
+      "en": "A red blood cell carries oxygen.",
+      "example": "cigarette (sigorat]",
+      "unit": 21,
+      "id": "21-5",
+      "fa": "A red blood cell carries oxygen."
+    },
+    {
+      "word": "cigarette",
+      "en": "Cigarette smoking is terrible for your health.",
+      "example": "Code {koud)",
+      "unit": 21,
+      "id": "21-6",
+      "fa": "Cigarette smoking is terrible for your health."
+    },
+    {
+      "word": "code",
+      "en": "She used the code to solve the puzzle.",
+      "example": "CUre [kjur]",
+      "unit": 21,
+      "id": "21-7",
+      "fa": "She used the code to solve the puzzle."
+    },
+    {
+      "word": "cure",
+      "en": "Scientists are still working on finding a cure for diabetes.",
+      "example": "| destruction (distrAkjan)",
+      "unit": 21,
+      "id": "21-8",
+      "fa": "Scientists are still working on finding a cure for diabetes."
+    },
+    {
+      "word": "destruction",
+      "en": "The wildfires left the forest in a state of destruction.",
+      "example": "DNA (ci:énei)",
+      "unit": 21,
+      "id": "21-9",
+      "fa": "The wildfires left the forest in a state of destruction."
+    },
+    {
+      "word": "DNA",
+      "en": "The police sometimes use DNA to solve crime.",
+      "example": "OV Track 21-1 extensive [iksténsiv]",
+      "unit": 21,
+      "id": "21-10",
+      "fa": "The police sometimes use DNA to solve crime."
+    },
+    {
+      "word": "extensive",
+      "en": "The game drew extensive media coverage.",
+      "example": "female (fi:meil)",
+      "unit": 21,
+      "id": "21-11",
+      "fa": "The game drew extensive media coverage."
+    },
+    {
+      "word": "female",
+      "en": "She is the only female student in her class with short hair.",
+      "example": "furthermore (f6::6arms:1)",
+      "unit": 21,
+      "id": "21-12",
+      "fa": "She is the only female student in her class with short hair."
+    },
+    {
+      "word": "furthermore",
+      "en": "She’s clever, and furthermore, she is not afraid of work.",
+      "example": "gene (dzi:n}",
+      "unit": 21,
+      "id": "21-13",
+      "fa": "She’s clever, and furthermore, she is not afraid of work."
+    },
+    {
+      "word": "gene",
+      "en": "Gene therapy is sometimes used to treat an illness.",
+      "example": "inherit [inherit]",
+      "unit": 21,
+      "id": "21-14",
+      "fa": "Gene therapy is sometimes used to treat an illness."
+    },
+    {
+      "word": "inherit",
+      "en": "All the girls in my family inherit red hair from my great-grandmother.",
+      "example": "link [link]",
+      "unit": 21,
+      "id": "21-15",
+      "fa": "All the girls in my family inherit red hair from my great-grandmother."
+    },
+    {
+      "word": "link",
+      "en": "The two lines in the poem share a common link.",
+      "example": "male {meil]",
+      "unit": 21,
+      "id": "21-16",
+      "fa": "The two lines in the poem share a common link."
+    },
+    {
+      "word": "male",
+      "en": "He was the only male in the store.",
+      "example": "population {papjuieifon)",
+      "unit": 21,
+      "id": "21-17",
+      "fa": "He was the only male in the store."
+    },
+    {
+      "word": "population",
+      "en": "The population of our city is steadily growing.",
+      "example": "result [rizAit",
+      "unit": 21,
+      "id": "21-18",
+      "fa": "The population of our city is steadily growing."
+    },
+    {
+      "word": "result",
+      "en": "The result of her experiment was surprising.",
+      "example": "Sugar [figer]",
+      "unit": 21,
+      "id": "21-19",
+      "fa": "The result of her experiment was surprising."
+    },
+    {
+      "word": "sugar",
+      "en": "She added extra sugar to her tea.",
+      "example": "| accommodate [ekamaceit]",
+      "unit": 21,
+      "id": "21-20",
+      "fa": "She added extra sugar to her tea."
+    },
+    {
+      "word": "accommodate",
+      "en": "The meeting room can accommodate nine people.",
+      "example": "CirCUS [sé:rkes]",
+      "unit": 22,
+      "id": "22-1",
+      "fa": "The meeting room can accommodate nine people."
+    },
+    {
+      "word": "circus",
+      "en": "| like to go to the circus to see the animals do tricks.",
+      "example": "coincide [kouinsaid]",
+      "unit": 22,
+      "id": "22-2",
+      "fa": "| like to go to the circus to see the animals do tricks."
+    },
+    {
+      "word": "coincide",
+      "en": "My birthday coincides with Christmas.",
+      "example": "commission {kamifen}",
+      "unit": 22,
+      "id": "22-3",
+      "fa": "My birthday coincides with Christmas."
+    },
+    {
+      "word": "commission",
+      "en": "The artist was commissioned to create a picture.",
+      "example": "dose (dous}",
+      "unit": 22,
+      "id": "22-4",
+      "fa": "The artist was commissioned to create a picture."
+    },
+    {
+      "word": "dose",
+      "en": "My mother gave me a dose of medicine before | went to bed.",
+      "example": "dye (dai)",
+      "unit": 22,
+      "id": "22-5",
+      "fa": "My mother gave me a dose of medicine before | went to bed."
+    },
+    {
+      "word": "dye",
+      "en": "Valery got her hair dyed at the salon yesterday.",
+      "example": "extent [ikstént]",
+      "unit": 22,
+      "id": "22-6",
+      "fa": "Valery got her hair dyed at the salon yesterday."
+    },
+    {
+      "word": "extent",
+      "en": "He ate to such an extent that he became overweight.",
+      "example": "gender (dzéndar]",
+      "unit": 22,
+      "id": "22-7",
+      "fa": "He ate to such an extent that he became overweight."
+    },
+    {
+      "word": "gender",
+      "en": "Do you know the gender of her new baby?",
+      "example": "headline (nédiain}",
+      "unit": 22,
+      "id": "22-8",
+      "fa": "Do you know the gender of her new baby?"
+    },
+    {
+      "word": "headline",
+      "en": "The headline on the front page was about the economy.",
+      "example": "informal [infé:rmal]",
+      "unit": 22,
+      "id": "22-9",
+      "fa": "The headline on the front page was about the economy."
+    },
+    {
+      "word": "informal",
+      "en": "They had an informal meeting to talk about their experiences.",
+      "example": "OV Track 22-1 inquire [inkwaiar)",
+      "unit": 22,
+      "id": "22-10",
+      "fa": "They had an informal meeting to talk about their experiences."
+    },
+    {
+      "word": "inquire",
+      "en": "Dad called to inquire about the price of tickets for the show.",
+      "example": "MeSSENGEF [mésandzer)",
+      "unit": 22,
+      "id": "22-11",
+      "fa": "Dad called to inquire about the price of tickets for the show."
+    },
+    {
+      "word": "messenger",
+      "en": "The messenger delivered an important document to the office.",
+      "example": "peer [pier]",
+      "unit": 22,
+      "id": "22-12",
+      "fa": "The messenger delivered an important document to the office."
+    },
+    {
+      "word": "peer",
+      "en": "She peered at people through the window.",
+      "example": "portrait (pd:rtrit]",
+      "unit": 22,
+      "id": "22-13",
+      "fa": "She peered at people through the window."
+    },
+    {
+      "word": "portrait",
+      "en": "| saw many religious portraits when | went to the museum.",
+      "example": "POSE [pouz}",
+      "unit": 22,
+      "id": "22-14",
+      "fa": "| saw many religious portraits when | went to the museum."
+    },
+    {
+      "word": "pose",
+      "en": "The kids and their dog posed for a picture.",
+      "example": "ranch [rent)",
+      "unit": 22,
+      "id": "22-15",
+      "fa": "The kids and their dog posed for a picture."
+    },
+    {
+      "word": "ranch",
+      "en": "My uncle has many horses on his ranch.",
+      "example": "steer (stio:1)",
+      "unit": 22,
+      "id": "22-16",
+      "fa": "My uncle has many horses on his ranch."
+    },
+    {
+      "word": "steer",
+      "en": "He steered the go-cart around the track.",
+      "example": "stri Pe [straip]",
+      "unit": 22,
+      "id": "22-17",
+      "fa": "He steered the go-cart around the track."
+    },
+    {
+      "word": "stripe",
+      "en": "The flag of the United States has red and white stripes.",
+      "example": "tame {teim)",
+      "unit": 22,
+      "id": "22-18",
+      "fa": "The flag of the United States has red and white stripes."
+    },
+    {
+      "word": "tame",
+      "en": "The tame bird rested in his hand.",
+      "example": "tempt {tempt} a To tempt people is to offer them something they want but shouldn't have | wasn’t hungry, but she tempted me with a piece of my favorite cake. UNIT WORD LIST ban [ben]",
+      "unit": 22,
+      "id": "22-19",
+      "fa": "The tame bird rested in his hand."
+    },
+    {
+      "word": "tempt",
+      "en": "To tempt people is to offer them something they want but shouldn't have.",
+      "example": "I wasn't hungry, but she tempted me with my favorite cake.",
+      "unit": 22,
+      "id": "22-20",
+      "fa": "To tempt people is to offer them something they want but shouldn't have."
+    },
+    {
+      "word": "ban",
+      "en": "Smoking is banned in this building.",
+      "example": "cautious {k3:fes]",
+      "unit": 23,
+      "id": "23-1",
+      "fa": "Smoking is banned in this building."
+    },
+    {
+      "word": "cautious",
+      "en": "Be very cautious as you stack those boxes.",
+      "example": "confess [kanfés]",
+      "unit": 23,
+      "id": "23-2",
+      "fa": "Be very cautious as you stack those boxes."
+    },
+    {
+      "word": "confess",
+      "en": "The woman confessed that she had stolen the money.",
+      "example": "cottage (katid3]",
+      "unit": 23,
+      "id": "23-3",
+      "fa": "The woman confessed that she had stolen the money."
+    },
+    {
+      "word": "cottage",
+      "en": "My aunt lives in a pretty cottage in the mountains.",
+      "example": "daytime (deitaim",
+      "unit": 23,
+      "id": "23-4",
+      "fa": "My aunt lives in a pretty cottage in the mountains."
+    },
+    {
+      "word": "daytime",
+      "en": "The kids are only allowed to play outside in the daytime.",
+      "example": "desperate {(désparit]",
+      "unit": 23,
+      "id": "23-5",
+      "fa": "The kids are only allowed to play outside in the daytime."
+    },
+    {
+      "word": "desperate",
+      "en": "I'm desperate to find a new job.",
+      "example": "exhausting [igz5:stin)",
+      "unit": 23,
+      "id": "23-6",
+      "fa": "I'm desperate to find a new job."
+    },
+    {
+      "word": "exhausting",
+      "en": "After an exhausting journey, we finally arrived.",
+      "example": "fade {reid}",
+      "unit": 23,
+      "id": "23-7",
+      "fa": "After an exhausting journey, we finally arrived."
+    },
+    {
+      "word": "fade",
+      "en": "The piece of cloth | found was old and faded.",
+      "example": "fierce ffars)",
+      "unit": 23,
+      "id": "23-8",
+      "fa": "The piece of cloth | found was old and faded."
+    },
+    {
+      "word": "fierce",
+      "en": "Wolves are fierce animals. Do not disturb them.",
+      "example": "gamble [gzmbal)",
+      "unit": 23,
+      "id": "23-9",
+      "fa": "Wolves are fierce animals. Do not disturb them."
+    },
+    {
+      "word": "gamble",
+      "en": "Many people like to go to casinos to gamble.",
+      "example": "OV Track 23-1 lawn (1o:n)",
+      "unit": 23,
+      "id": "23-10",
+      "fa": "Many people like to go to casinos to gamble."
+    },
+    {
+      "word": "lawn",
+      "en": "My dad keeps the lawn in front of our house very neat.",
+      "example": "MOW [mou]",
+      "unit": 23,
+      "id": "23-11",
+      "fa": "My dad keeps the lawn in front of our house very neat."
+    },
+    {
+      "word": "mow",
+      "en": "| mow our lawn every weekend.",
+      "example": "outlaw {autis:]",
+      "unit": 23,
+      "id": "23-12",
+      "fa": "| mow our lawn every weekend."
+    },
+    {
+      "word": "outlaw",
+      "en": "The police passed out posters of the outlaw to all the people.",
+      "example": "prospect [praspekt]",
+      "unit": 23,
+      "id": "23-13",
+      "fa": "The police passed out posters of the outlaw to all the people."
+    },
+    {
+      "word": "prospect",
+      "en": "He wakes up every morning with the prospect of having a good day.",
+      "example": "Purse [ps:rs)",
+      "unit": 23,
+      "id": "23-14",
+      "fa": "He wakes up every morning with the prospect of having a good day."
+    },
+    {
+      "word": "purse",
+      "en": "My sister likes to buy designer purses.",
+      "example": "rod [roqj",
+      "unit": 23,
+      "id": "23-15",
+      "fa": "My sister likes to buy designer purses."
+    },
+    {
+      "word": "rod",
+      "en": "| bought a new fishing red to use while on vacation.",
+      "example": "seldom [séldem]",
+      "unit": 23,
+      "id": "23-16",
+      "fa": "| bought a new fishing red to use while on vacation."
+    },
+    {
+      "word": "seldom",
+      "en": "It seldom rains in southern Arizona.",
+      "example": "shave jeiv)",
+      "unit": 23,
+      "id": "23-17",
+      "fa": "It seldom rains in southern Arizona."
+    },
+    {
+      "word": "shave",
+      "en": "My father shaves his face every day because he doesn’t want a beard.",
+      "example": "terrified {terataic)",
+      "unit": 23,
+      "id": "23-18",
+      "fa": "My father shaves his face every day because he doesn’t want a beard."
+    },
+    {
+      "word": "terrified",
+      "en": "When| saw the ghost, | was absolutely terrified!",
+      "example": "wizard [wize:rd]",
+      "unit": 23,
+      "id": "23-19",
+      "fa": "When| saw the ghost, | was absolutely terrified!"
+    },
+    {
+      "word": "wizard",
+      "en": "The wizard made gold fall from the sky.",
+      "example": "WORD LIST abroad {abr3:4)",
+      "unit": 23,
+      "id": "23-20",
+      "fa": "The wizard made gold fall from the sky."
+    },
+    {
+      "word": "abroad",
+      "en": "My friend is going on a summer trip abroad.",
+      "example": "airline (éariain)",
+      "unit": 24,
+      "id": "24-1",
+      "fa": "My friend is going on a summer trip abroad."
+    },
+    {
+      "word": "airline",
+      "en": "The airline has excellent customer service.",
+      "example": "audience [5:dians]",
+      "unit": 24,
+      "id": "24-2",
+      "fa": "The airline has excellent customer service."
+    },
+    {
+      "word": "audience",
+      "en": "He was excited to be part of the audience.",
+      "example": "bargain [ba:rgen]",
+      "unit": 24,
+      "id": "24-3",
+      "fa": "He was excited to be part of the audience."
+    },
+    {
+      "word": "bargain",
+      "en": "She was looking forward to getting a good bargain at the supermarket.",
+      "example": "| brief [bri:f]",
+      "unit": 24,
+      "id": "24-4",
+      "fa": "She was looking forward to getting a good bargain at the supermarket."
+    },
+    {
+      "word": "brief",
+      "en": "The lawyers took a brief break.",
+      "example": "currency [ké:ransi",
+      "unit": 24,
+      "id": "24-5",
+      "fa": "The lawyers took a brief break."
+    },
+    {
+      "word": "currency",
+      "en": "The currency in China is different from that in Australia.",
+      "example": "data (deita]",
+      "unit": 24,
+      "id": "24-6",
+      "fa": "The currency in China is different from that in Australia."
+    },
+    {
+      "word": "data",
+      "en": "He saved all the data on his computer.",
+      "example": "domestic {domeéstikj",
+      "unit": 24,
+      "id": "24-7",
+      "fa": "He saved all the data on his computer."
+    },
+    {
+      "word": "domestic",
+      "en": "The airline has fifty domestic flights daily.",
+      "example": "draft [dreett)",
+      "unit": 24,
+      "id": "24-8",
+      "fa": "The airline has fifty domestic flights daily."
+    },
+    {
+      "word": "draft",
+      "en": "He was writing his first draft.",
+      "example": "gather [gz6or)",
+      "unit": 24,
+      "id": "24-9",
+      "fa": "He was writing his first draft."
+    },
+    {
+      "word": "gather",
+      "en": "We will gather the children before the meeting.",
+      "example": "OV Track 24-1 hobby [havi",
+      "unit": 24,
+      "id": "24-10",
+      "fa": "We will gather the children before the meeting."
+    },
+    {
+      "word": "hobby",
+      "en": "She liked to paint as a hobby.",
+      "example": "INCOME {inkam]",
+      "unit": 24,
+      "id": "24-11",
+      "fa": "She liked to paint as a hobby."
+    },
+    {
+      "word": "income",
+      "en": "She was saving her income to buy a house.",
+      "example": "jet taset)",
+      "unit": 24,
+      "id": "24-12",
+      "fa": "She was saving her income to buy a house."
+    },
+    {
+      "word": "jet",
+      "en": "Her company ownsa private jet.",
+      "example": "maximum [meksemam]",
+      "unit": 24,
+      "id": "24-13",
+      "fa": "Her company ownsa private jet."
+    },
+    {
+      "word": "maximum",
+      "en": "The maximum driving speed here is 80 km/h.",
+      "example": "official [orjay",
+      "unit": 24,
+      "id": "24-14",
+      "fa": "The maximum driving speed here is 80 km/h."
+    },
+    {
+      "word": "official",
+      "en": "Her official degree was being transferred.",
+      "example": "recommend [rékaménd]",
+      "unit": 24,
+      "id": "24-15",
+      "fa": "Her official degree was being transferred."
+    },
+    {
+      "word": "recommend",
+      "en": "His doctor will recommend the best medicine for her cough.",
+      "example": "refer (rifé:r)",
+      "unit": 24,
+      "id": "24-16",
+      "fa": "His doctor will recommend the best medicine for her cough."
+    },
+    {
+      "word": "refer",
+      "en": "Mr. Cid referred to the time to show Bill that he was late for class.",
+      "example": "remote [riméut)",
+      "unit": 24,
+      "id": "24-17",
+      "fa": "Mr. Cid referred to the time to show Bill that he was late for class."
+    },
+    {
+      "word": "remote",
+      "en": "He lived in a remote village in the Himalayas.",
+      "example": "sleepless (sii:piis]",
+      "unit": 24,
+      "id": "24-18",
+      "fa": "He lived in a remote village in the Himalayas."
+    },
+    {
+      "word": "sleepless",
+      "en": "Jill had a sleepless night because she had so much on her mind.",
+      "example": "volume vaiju:m)",
+      "unit": 24,
+      "id": "24-19",
+      "fa": "Jill had a sleepless night because she had so much on her mind."
+    },
+    {
+      "word": "volume",
+      "en": "The volume of cars in the parking lot was steadily increasing.",
+      "example": "circulate (s3:rkjulait]",
+      "unit": 24,
+      "id": "24-20",
+      "fa": "The volume of cars in the parking lot was steadily increasing."
+    },
+    {
+      "word": "circulate",
+      "en": "The fan helped to circulate cool air through the room.",
+      "example": "consequent [kansikwent]",
+      "unit": 25,
+      "id": "25-1",
+      "fa": "The fan helped to circulate cool air through the room."
+    },
+    {
+      "word": "consequent",
+      "en": "Her consequent rash came after she touched the poisonous plant.",
+      "example": "derive {(diraiv)",
+      "unit": 25,
+      "id": "25-2",
+      "fa": "Her consequent rash came after she touched the poisonous plant."
+    },
+    {
+      "word": "derive",
+      "en": "Red’s nickname was derived from the color of her hair.",
+      "example": "drown (draun]",
+      "unit": 25,
+      "id": "25-3",
+      "fa": "Red’s nickname was derived from the color of her hair."
+    },
+    {
+      "word": "drown",
+      "en": "He would have drowned if the sailors had not rescued him.",
+      "example": "dynasty (dainasti)",
+      "unit": 25,
+      "id": "25-4",
+      "fa": "He would have drowned if the sailors had not rescued him."
+    },
+    {
+      "word": "dynasty",
+      "en": "The ancient Egyptians had a dynasty that lasted for many years.",
+      "example": "fraction (irkjon)",
+      "unit": 25,
+      "id": "25-5",
+      "fa": "The ancient Egyptians had a dynasty that lasted for many years."
+    },
+    {
+      "word": "fraction",
+      "en": "Only a fraction of the cake was gone.",
+      "example": "frost {fro:st]",
+      "unit": 25,
+      "id": "25-6",
+      "fa": "Only a fraction of the cake was gone."
+    },
+    {
+      "word": "frost",
+      "en": "In the morning, the trees were all covered with frost.",
+      "example": "illusion [il:zen)",
+      "unit": 25,
+      "id": "25-7",
+      "fa": "In the morning, the trees were all covered with frost."
+    },
+    {
+      "word": "illusion",
+      "en": "Some pictures create an illusion for the eyes.",
+      "example": "invade {inveid)",
+      "unit": 25,
+      "id": "25-8",
+      "fa": "Some pictures create an illusion for the eyes."
+    },
+    {
+      "word": "invade",
+      "en": "The enemy forces tried to invade our country from the sky.",
+      "example": "lieutenant (iu:ténentj",
+      "unit": 25,
+      "id": "25-9",
+      "fa": "The enemy forces tried to invade our country from the sky."
+    },
+    {
+      "word": "lieutenant",
+      "en": "The lieutenant was a good leader, and his soldiers respected him.",
+      "example": "RE Ov Track 25-1 marine (meri:n)",
+      "unit": 25,
+      "id": "25-10",
+      "fa": "The lieutenant was a good leader, and his soldiers respected him."
+    },
+    {
+      "word": "marine",
+      "en": "A healthy ocean is full of marine animals.",
+      "example": "merit [merit]",
+      "unit": 25,
+      "id": "25-11",
+      "fa": "A healthy ocean is full of marine animals."
+    },
+    {
+      "word": "merit",
+      "en": "The actor received an award for his merits in the movie.",
+      "example": "Navy [néivi)",
+      "unit": 25,
+      "id": "25-12",
+      "fa": "The actor received an award for his merits in the movie."
+    },
+    {
+      "word": "navy",
+      "en": "My country is known for our strong navy.",
+      "example": "polar [pouler]",
+      "unit": 25,
+      "id": "25-13",
+      "fa": "My country is known for our strong navy."
+    },
+    {
+      "word": "polar",
+      "en": "Only a few people live in the Earth’s northern polar region.",
+      "example": "ray [rei]",
+      "unit": 25,
+      "id": "25-14",
+      "fa": "Only a few people live in the Earth’s northern polar region."
+    },
+    {
+      "word": "ray",
+      "en": "The sun’s warm rays covered the beach.",
+      "example": "resign (rizain]",
+      "unit": 25,
+      "id": "25-15",
+      "fa": "The sun’s warm rays covered the beach."
+    },
+    {
+      "word": "resign",
+      "en": "After | officially resigned from work, | said goodbye to my boss.",
+      "example": "suicide [sju:asaid}",
+      "unit": 25,
+      "id": "25-16",
+      "fa": "After | officially resigned from work, | said goodbye to my boss."
+    },
+    {
+      "word": "suicide",
+      "en": "Some people feel so sad that they think suicide is the only answer.",
+      "example": "tremble (trémbai",
+      "unit": 25,
+      "id": "25-17",
+      "fa": "Some people feel so sad that they think suicide is the only answer."
+    },
+    {
+      "word": "tremble",
+      "en": "Harry was not used to the cold, so he trembled most of the day.",
+      "example": "underlying [Anderiaiin)",
+      "unit": 25,
+      "id": "25-18",
+      "fa": "Harry was not used to the cold, so he trembled most of the day."
+    },
+    {
+      "word": "underlying",
+      "en": "Her underlying fear of flying reduced her traveling options.",
+      "example": "via [vaio]",
+      "unit": 25,
+      "id": "25-19",
+      "fa": "Her underlying fear of flying reduced her traveling options."
+    },
+    {
+      "word": "via",
+      "en": "We arrived in the city from the airport via the train.",
+      "example": "WORD LIST has: | - AlLEF [5:Itar)",
+      "unit": 25,
+      "id": "25-20",
+      "fa": "We arrived in the city from the airport via the train."
+    },
+    {
+      "word": "alter",
+      "en": "| altered the color of my nails to match my hair.",
+      "example": "aside [asaid}",
+      "unit": 26,
+      "id": "26-1",
+      "fa": "| altered the color of my nails to match my hair."
+    },
+    {
+      "word": "aside",
+      "en": "The man stood aside and opened the door for me.",
+      "example": "autumn (5::am]",
+      "unit": 26,
+      "id": "26-2",
+      "fa": "The man stood aside and opened the door for me."
+    },
+    {
+      "word": "autumn",
+      "en": "| love when the leaves fall in autumn because | can play in them.",
+      "example": "blend (blend)",
+      "unit": 26,
+      "id": "26-3",
+      "fa": "| love when the leaves fall in autumn because | can play in them."
+    },
+    {
+      "word": "blend",
+      "en": "My wife blended together all of the ingredients to make a delicious stew.",
+      "example": "collapse [kolzps]",
+      "unit": 26,
+      "id": "26-4",
+      "fa": "My wife blended together all of the ingredients to make a delicious stew."
+    },
+    {
+      "word": "collapse",
+      "en": "The tree collapsed right in front of our house.",
+      "example": "crush {kraj",
+      "unit": 26,
+      "id": "26-5",
+      "fa": "The tree collapsed right in front of our house."
+    },
+    {
+      "word": "crush",
+      "en": "Selena’s new car was crushed when the tree fell on top of it.",
+      "example": "Curve [ka:rv)",
+      "unit": 26,
+      "id": "26-6",
+      "fa": "Selena’s new car was crushed when the tree fell on top of it."
+    },
+    {
+      "word": "curve",
+      "en": "The road curves to the left and to the right.",
+      "example": "disgusting {disgistin)",
+      "unit": 26,
+      "id": "26-7",
+      "fa": "The road curves to the left and to the right."
+    },
+    {
+      "word": "disgusting",
+      "en": "After running all day, Greg's feet had a disgusting odor.",
+      "example": "drain (dreinj",
+      "unit": 26,
+      "id": "26-8",
+      "fa": "After running all day, Greg's feet had a disgusting odor."
+    },
+    {
+      "word": "drain",
+      "en": "The water in the sink goes down the drain as you wash your hands.",
+      "example": "embrace [imbréis)",
+      "unit": 26,
+      "id": "26-9",
+      "fa": "The water in the sink goes down the drain as you wash your hands."
+    },
+    {
+      "word": "embrace",
+      "en": "When they saw each other again, the happy couple embraced.",
+      "example": "Oh, RO Bee ©) Track 26-1 envy [énvi]",
+      "unit": 26,
+      "id": "26-10",
+      "fa": "When they saw each other again, the happy couple embraced."
+    },
+    {
+      "word": "envy",
+      "en": "Sally envied the happy couple.",
+      "example": "fireworks [faiarwa:rks]",
+      "unit": 26,
+      "id": "26-11",
+      "fa": "Sally envied the happy couple."
+    },
+    {
+      "word": "fireworks",
+      "en": "The display of fireworks was so beautiful.",
+      "example": "flour (fauer)",
+      "unit": 26,
+      "id": "26-12",
+      "fa": "The display of fireworks was so beautiful."
+    },
+    {
+      "word": "flour",
+      "en": "| wanted to bake a pie, but | needed flour.",
+      "example": "fuse {fu-z)",
+      "unit": 26,
+      "id": "26-13",
+      "fa": "| wanted to bake a pie, but | needed flour."
+    },
+    {
+      "word": "fuse",
+      "en": "The boy lit the fuse on the rocket and waited for it to burst in the sky.",
+      "example": "ginger (cindzar]",
+      "unit": 26,
+      "id": "26-14",
+      "fa": "The boy lit the fuse on the rocket and waited for it to burst in the sky."
+    },
+    {
+      "word": "ginger",
+      "en": "Ginger is a common ingredient in many dishes from India.",
+      "example": "jealous [az¢élas)",
+      "unit": 26,
+      "id": "26-15",
+      "fa": "Ginger is a common ingredient in many dishes from India."
+    },
+    {
+      "word": "jealous",
+      "en": "Miriam was jealous because Sue was paying too much attention to Jim.",
+      "example": "paste [peist}",
+      "unit": 26,
+      "id": "26-16",
+      "fa": "Miriam was jealous because Sue was paying too much attention to Jim."
+    },
+    {
+      "word": "paste",
+      "en": "My son needed some paste for a school project.",
+      "example": "receipt (risi:t]",
+      "unit": 26,
+      "id": "26-17",
+      "fa": "My son needed some paste for a school project."
+    },
+    {
+      "word": "receipt",
+      "en": "After looking at my receipt, | realized that | had spent too much money.",
+      "example": "wipe [waip]}",
+      "unit": 26,
+      "id": "26-18",
+      "fa": "After looking at my receipt, | realized that | had spent too much money."
+    },
+    {
+      "word": "wipe",
+      "en": "She wiped the dust from the windows.",
+      "example": "wire [waie:r]",
+      "unit": 26,
+      "id": "26-19",
+      "fa": "She wiped the dust from the windows."
+    },
+    {
+      "word": "wire",
+      "en": "The wires were connected to towers that brought electricity to the city.",
+      "example": "WORD LIST © acknowledge [aknatid3}",
+      "unit": 26,
+      "id": "26-20",
+      "fa": "The wires were connected to towers that brought electricity to the city."
+    },
+    {
+      "word": "acknowledge",
+      "en": "The teacher acknowledged that the young student was hungry.",
+      "example": "O) ambassador [embzsador]",
+      "unit": 27,
+      "id": "27-1",
+      "fa": "The teacher acknowledged that the young student was hungry."
+    },
+    {
+      "word": "ambassador",
+      "en": "The ambassador from Korea was in charge of the conference.",
+      "example": "oO blonde (bicnd}",
+      "unit": 27,
+      "id": "27-2",
+      "fa": "The ambassador from Korea was in charge of the conference."
+    },
+    {
+      "word": "blonde",
+      "en": "My cousin is a blonde with blue eyes.",
+      "example": "CONQUEF [kanker]",
+      "unit": 27,
+      "id": "27-3",
+      "fa": "My cousin is a blonde with blue eyes."
+    },
+    {
+      "word": "conquer",
+      "en": "The soldiers were trying to conquer the world.",
+      "example": "OD drag (drzq)",
+      "unit": 27,
+      "id": "27-4",
+      "fa": "The soldiers were trying to conquer the world."
+    },
+    {
+      "word": "drag",
+      "en": "The dog was dragging his owner down the street.",
+      "example": "O exaggerate [igzzzerait]",
+      "unit": 27,
+      "id": "27-5",
+      "fa": "The dog was dragging his owner down the street."
+    },
+    {
+      "word": "exaggerate",
+      "en": "Jimmy wasn’t exaggerating about the seriousness of his injury.",
+      "example": "© heritage jheritia)",
+      "unit": 27,
+      "id": "27-6",
+      "fa": "Jimmy wasn’t exaggerating about the seriousness of his injury."
+    },
+    {
+      "word": "heritage",
+      "en": "Teepees are part of the heritage of the Native Americans of the plains.",
+      "example": "0 insult finsait)",
+      "unit": 27,
+      "id": "27-7",
+      "fa": "Teepees are part of the heritage of the Native Americans of the plains."
+    },
+    {
+      "word": "insult",
+      "en": "The girls insulted each other all afternoon.",
+      "example": "QO meanwhile [mi-nhwail",
+      "unit": 27,
+      "id": "27-8",
+      "fa": "The girls insulted each other all afternoon."
+    },
+    {
+      "word": "meanwhile",
+      "en": "action. He wants to be a doctor in the future, but meanwhile, he works a regular job.",
+      "example": "O necklace jnekiis)",
+      "unit": 27,
+      "id": "27-9",
+      "fa": "action. He wants to be a doctor in the future, but meanwhile, he works a regular job."
+    },
+    {
+      "word": "necklace",
+      "en": "Joyce received a lovely pearl necklace for her wedding anniversary.",
+      "example": "Ov Track 27-1 © noble [noubal",
+      "unit": 27,
+      "id": "27-10",
+      "fa": "Joyce received a lovely pearl necklace for her wedding anniversary."
+    },
+    {
+      "word": "noble",
+      "en": "The Queen invited a noble from a nearby country to dinner.",
+      "example": "precious [préjas)",
+      "unit": 27,
+      "id": "27-11",
+      "fa": "The Queen invited a noble from a nearby country to dinner."
+    },
+    {
+      "word": "precious",
+      "en": "In a desert, water can be more precious than money.",
+      "example": "© prejudice jprédzucis)",
+      "unit": 27,
+      "id": "27-12",
+      "fa": "In a desert, water can be more precious than money."
+    },
+    {
+      "word": "prejudice",
+      "en": "The company’s rules against gender prejudice must be enforced.",
+      "example": "FUMOF [ri:ma:r]",
+      "unit": 27,
+      "id": "27-13",
+      "fa": "The company’s rules against gender prejudice must be enforced."
+    },
+    {
+      "word": "rumor",
+      "en": "Carla was spreading rumors around the office.",
+      "example": "Sin {sin}",
+      "unit": 27,
+      "id": "27-14",
+      "fa": "Carla was spreading rumors around the office."
+    },
+    {
+      "word": "sin",
+      "en": "Taking something that doesn’t belong to you is a sin.",
+      "example": "-) spectacle (spektaki)",
+      "unit": 27,
+      "id": "27-15",
+      "fa": "Taking something that doesn’t belong to you is a sin."
+    },
+    {
+      "word": "spectacle",
+      "en": "Niagara Falls is quite a spectacle.",
+      "example": "stack {ste",
+      "unit": 27,
+      "id": "27-16",
+      "fa": "Niagara Falls is quite a spectacle."
+    },
+    {
+      "word": "stack",
+      "en": "There was a stack of paperwork on his desk to complete.",
+      "example": "SUSPICIOUS ([sespijes]",
+      "unit": 27,
+      "id": "27-17",
+      "fa": "There was a stack of paperwork on his desk to complete."
+    },
+    {
+      "word": "suspicious",
+      "en": "Dad was suspicious of the caller on the line.",
+      "example": "( ) tin tin)",
+      "unit": 27,
+      "id": "27-18",
+      "fa": "Dad was suspicious of the caller on the line."
+    },
+    {
+      "word": "tin",
+      "en": "Soup is a food that is often sold in tin cans.",
+      "example": "VaS@ [veis]",
+      "unit": 27,
+      "id": "27-19",
+      "fa": "Soup is a food that is often sold in tin cans."
+    },
+    {
+      "word": "vase",
+      "en": "The vase was filled with such lovely flowers.",
+      "example": "WORD LIST ache (eik]",
+      "unit": 27,
+      "id": "27-20",
+      "fa": "The vase was filled with such lovely flowers."
+    },
+    {
+      "word": "ache",
+      "en": "Mindy’s head ached because she bumped it against the wall.",
+      "example": ") arctic [a:rktik]",
+      "unit": 28,
+      "id": "28-1",
+      "fa": "Mindy’s head ached because she bumped it against the wall."
+    },
+    {
+      "word": "arctic",
+      "en": "It is cold when the arctic winds blow.",
+      "example": "canal [konei]",
+      "unit": 28,
+      "id": "28-2",
+      "fa": "It is cold when the arctic winds blow."
+    },
+    {
+      "word": "canal",
+      "en": "The city of Venice, Italy, has many canals.",
+      "example": "chemist {kémist]",
+      "unit": 28,
+      "id": "28-3",
+      "fa": "The city of Venice, Italy, has many canals."
+    },
+    {
+      "word": "chemist",
+      "en": "My mother is a successful chemist who helps invent new products.",
+      "example": "chill (xii",
+      "unit": 28,
+      "id": "28-4",
+      "fa": "My mother is a successful chemist who helps invent new products."
+    },
+    {
+      "word": "chill",
+      "en": "The chill from the cold wind made Bill shiver.",
+      "example": "CONGFESS [ksngris}",
+      "unit": 28,
+      "id": "28-5",
+      "fa": "The chill from the cold wind made Bill shiver."
+    },
+    {
+      "word": "congress",
+      "en": "Congress makes laws for people to follow.",
+      "example": "dairy (de6rij",
+      "unit": 28,
+      "id": "28-6",
+      "fa": "Congress makes laws for people to follow."
+    },
+    {
+      "word": "dairy",
+      "en": "Things like milk and cheese are dairy foods.",
+      "example": "| descend {diséndj",
+      "unit": 28,
+      "id": "28-7",
+      "fa": "Things like milk and cheese are dairy foods."
+    },
+    {
+      "word": "descend",
+      "en": "| descended the stairs to get out of the building.",
+      "example": "| GFOCEF [grousar]",
+      "unit": 28,
+      "id": "28-8",
+      "fa": "| descended the stairs to get out of the building."
+    },
+    {
+      "word": "grocer",
+      "en": "Our grocer, Mr. Smith, is a very kind man.",
+      "example": "hesitate (nezateit)",
+      "unit": 28,
+      "id": "28-9",
+      "fa": "Our grocer, Mr. Smith, is a very kind man."
+    },
+    {
+      "word": "hesitate",
+      "en": "He hesitated for a moment before he decided which one to choose.",
+      "example": "Ov Track 28-1 institution {instetju:fon]",
+      "unit": 28,
+      "id": "28-10",
+      "fa": "He hesitated for a moment before he decided which one to choose."
+    },
+    {
+      "word": "institution",
+      "en": "Banks are vital institutions that businesses and people use every day.",
+      "example": "JOg [4309]",
+      "unit": 28,
+      "id": "28-11",
+      "fa": "Banks are vital institutions that businesses and people use every day."
+    },
+    {
+      "word": "jog",
+      "en": "He jogs every day so he can be healthier.",
+      "example": "merchant [ma:rtfont}",
+      "unit": 28,
+      "id": "28-12",
+      "fa": "He jogs every day so he can be healthier."
+    },
+    {
+      "word": "merchant",
+      "en": "The merchant was selling used cars.",
+      "example": "poke [pouk|",
+      "unit": 28,
+      "id": "28-13",
+      "fa": "The merchant was selling used cars."
+    },
+    {
+      "word": "poke",
+      "en": "| poked my finger on a thumb tack.",
+      "example": "postpone [poustpoun}",
+      "unit": 28,
+      "id": "28-14",
+      "fa": "| poked my finger on a thumb tack."
+    },
+    {
+      "word": "postpone",
+      "en": "They postponed the meeting until Elena arrived.",
+      "example": "splash (spiej",
+      "unit": 28,
+      "id": "28-15",
+      "fa": "They postponed the meeting until Elena arrived."
+    },
+    {
+      "word": "splash",
+      "en": "Some green paint splashed upon the floor.",
+      "example": "stubborn jstAbarn}",
+      "unit": 28,
+      "id": "28-16",
+      "fa": "Some green paint splashed upon the floor."
+    },
+    {
+      "word": "stubborn",
+      "en": "Both of my parents are stubborn. They never give in to each other.",
+      "example": "suburb [s)bo:rb]",
+      "unit": 28,
+      "id": "28-17",
+      "fa": "Both of my parents are stubborn. They never give in to each other."
+    },
+    {
+      "word": "suburb",
+      "en": "| grew up in the suburbs, only a few minutes outside of the city.",
+      "example": "tide [taia)",
+      "unit": 28,
+      "id": "28-18",
+      "fa": "| grew up in the suburbs, only a few minutes outside of the city."
+    },
+    {
+      "word": "tide",
+      "en": "The tide continued to craw! upon the beach little by little.",
+      "example": "tragedy [tredzadi]",
+      "unit": 28,
+      "id": "28-19",
+      "fa": "The tide continued to craw! upon the beach little by little."
+    },
+    {
+      "word": "tragedy",
+      "en": "It was a tragedy when his house was struck by lightning and burned.",
+      "example": "bomb [bam",
+      "unit": 28,
+      "id": "28-20",
+      "fa": "It was a tragedy when his house was struck by lightning and burned."
+    },
+    {
+      "word": "bomb",
+      "en": "The bomb will destroy anything that is nearby.",
+      "example": "0 certificate [sartifakot)",
+      "unit": 29,
+      "id": "29-1",
+      "fa": "The bomb will destroy anything that is nearby."
+    },
+    {
+      "word": "certificate",
+      "en": "| was given a certificate for completing the computer course.",
+      "example": "circumstance {s8:rkamstens]",
+      "unit": 29,
+      "id": "29-2",
+      "fa": "| was given a certificate for completing the computer course."
+    },
+    {
+      "word": "circumstance",
+      "en": "There were many circumstances behind their success, like hard work.",
+      "example": "0 Coffin [ks:fin]",
+      "unit": 29,
+      "id": "29-3",
+      "fa": "There were many circumstances behind their success, like hard work."
+    },
+    {
+      "word": "coffin",
+      "en": "When people pass away, they are usually buried inside of a coffin.",
+      "example": "COPe [koup)",
+      "unit": 29,
+      "id": "29-4",
+      "fa": "When people pass away, they are usually buried inside of a coffin."
+    },
+    {
+      "word": "cope",
+      "en": "He copes with work stress by exercising three or four times a week.",
+      "example": "CriticisM [kritisizom|",
+      "unit": 29,
+      "id": "29-5",
+      "fa": "He copes with work stress by exercising three or four times a week."
+    },
+    {
+      "word": "criticism",
+      "en": "She had a lot of criticism about their new plan.",
+      "example": "a) devastate (dévasteit]",
+      "unit": 29,
+      "id": "29-6",
+      "fa": "She had a lot of criticism about their new plan."
+    },
+    {
+      "word": "devastate",
+      "en": "The entire wall was devastated.",
+      "example": "frown [fraun|",
+      "unit": 29,
+      "id": "29-7",
+      "fa": "The entire wall was devastated."
+    },
+    {
+      "word": "frown",
+      "en": "Melissa frowned when she found out that the party had been cancelled.",
+      "example": "a) 9aZe (geiz)",
+      "unit": 29,
+      "id": "29-8",
+      "fa": "Melissa frowned when she found out that the party had been cancelled."
+    },
+    {
+      "word": "gaze",
+      "en": "We used a telescope to gaze at the stars for over an hour.",
+      "example": "0 glance {gins}",
+      "unit": 29,
+      "id": "29-9",
+      "fa": "We used a telescope to gaze at the stars for over an hour."
+    },
+    {
+      "word": "glance",
+      "en": "She glanced behind her to see if he was looking at her.",
+      "example": "7 Track 29-1 ) grief (ari:",
+      "unit": 29,
+      "id": "29-10",
+      "fa": "She glanced behind her to see if he was looking at her."
+    },
+    {
+      "word": "grief",
+      "en": "The grief caused by losing her parents was very difficult for her.",
+      "example": "{) groom {gru:m)",
+      "unit": 29,
+      "id": "29-11",
+      "fa": "The grief caused by losing her parents was very difficult for her."
+    },
+    {
+      "word": "groom",
+      "en": "The groom looked happy as he walked with his new wife.",
+      "example": "©) license {iisans]",
+      "unit": 29,
+      "id": "29-12",
+      "fa": "The groom looked happy as he walked with his new wife."
+    },
+    {
+      "word": "license",
+      "en": "In the United States, you need a driver’s license to drive legally.",
+      "example": "microscope ([maikraskoup]",
+      "unit": 29,
+      "id": "29-13",
+      "fa": "In the United States, you need a driver’s license to drive legally."
+    },
+    {
+      "word": "microscope",
+      "en": "Germs cannot be seen without a microscope.",
+      "example": "nuclear {nju:kliar)",
+      "unit": 29,
+      "id": "29-14",
+      "fa": "Germs cannot be seen without a microscope."
+    },
+    {
+      "word": "nuclear",
+      "en": "Nuclear power plants provide inexpensive energy to cities.",
+      "example": "portray [po:rtréi)",
+      "unit": 29,
+      "id": "29-15",
+      "fa": "Nuclear power plants provide inexpensive energy to cities."
+    },
+    {
+      "word": "portray",
+      "en": "Her picture portrayed the house she grew up in when she was little.",
+      "example": "rotate [routeit)",
+      "unit": 29,
+      "id": "29-16",
+      "fa": "Her picture portrayed the house she grew up in when she was little."
+    },
+    {
+      "word": "rotate",
+      "en": "An airplane’s propellers rotate quickly to help it fly.",
+      "example": "souvenir jsu:vania:r]",
+      "unit": 29,
+      "id": "29-17",
+      "fa": "An airplane’s propellers rotate quickly to help it fly."
+    },
+    {
+      "word": "souvenir",
+      "en": "| bought a Russian doll as a souvenir on my trip to Moscow.",
+      "example": "~ submarine {sibmori:n)",
+      "unit": 29,
+      "id": "29-18",
+      "fa": "| bought a Russian doll as a souvenir on my trip to Moscow."
+    },
+    {
+      "word": "submarine",
+      "en": "The submarine dove under the sea so the enemy couldn't see it.",
+      "example": "| trace {treis}",
+      "unit": 29,
+      "id": "29-19",
+      "fa": "The submarine dove under the sea so the enemy couldn't see it."
+    },
+    {
+      "word": "trace",
+      "en": "He traced over the graph with his finger.",
+      "example": "WORD LIST 0 coastline {ksustiain]",
+      "unit": 29,
+      "id": "29-20",
+      "fa": "He traced over the graph with his finger."
+    },
+    {
+      "word": "coastline",
+      "en": "He noticed that most of the cities in Australia are on the coastline.",
+      "example": "deter (dita:1)",
+      "unit": 30,
+      "id": "30-1",
+      "fa": "He noticed that most of the cities in Australia are on the coastline."
+    },
+    {
+      "word": "deter",
+      "en": "Icy roads deter people from driving their cars.",
+      "example": "devise (aivaiz)",
+      "unit": 30,
+      "id": "30-2",
+      "fa": "Icy roads deter people from driving their cars."
+    },
+    {
+      "word": "devise",
+      "en": "The thieves devised a plan to steal the diamonds.",
+      "example": "distance (distons]",
+      "unit": 30,
+      "id": "30-3",
+      "fa": "The thieves devised a plan to steal the diamonds."
+    },
+    {
+      "word": "distance",
+      "en": "The distance between America and Russia is about 8,000 km.",
+      "example": "expertise {eksparti-z]",
+      "unit": 30,
+      "id": "30-4",
+      "fa": "The distance between America and Russia is about 8,000 km."
+    },
+    {
+      "word": "expertise",
+      "en": "John hasa lot of advertising expertise. He can sell anything!",
+      "example": "fracture [izxijo:r]",
+      "unit": 30,
+      "id": "30-5",
+      "fa": "John hasa lot of advertising expertise. He can sell anything!"
+    },
+    {
+      "word": "fracture",
+      "en": "Don’t stand on that leg because there is a fracture. It might get worse.",
+      "example": "headache [héderk)",
+      "unit": 30,
+      "id": "30-6",
+      "fa": "Don’t stand on that leg because there is a fracture. It might get worse."
+    },
+    {
+      "word": "headache",
+      "en": "My sister gets a headache every time she has a lot of stress.",
+      "example": "J implement [implemént]",
+      "unit": 30,
+      "id": "30-7",
+      "fa": "My sister gets a headache every time she has a lot of stress."
+    },
+    {
+      "word": "implement",
+      "en": "The school decided to implement a new teaching strategy.",
+      "example": "insight {insait)",
+      "unit": 30,
+      "id": "30-8",
+      "fa": "The school decided to implement a new teaching strategy."
+    },
+    {
+      "word": "insight",
+      "en": "The physics textbook gave the student a new insight about gravity.",
+      "example": "limb (im)",
+      "unit": 30,
+      "id": "30-9",
+      "fa": "The physics textbook gave the student a new insight about gravity."
+    },
+    {
+      "word": "limb",
+      "en": "The monkey sat on the tree limb and enjoyed a piece of fruit.",
+      "example": "ols '40] ll ey é Ov Track 30-1 Cj might {mait]",
+      "unit": 30,
+      "id": "30-10",
+      "fa": "The monkey sat on the tree limb and enjoyed a piece of fruit."
+    },
+    {
+      "word": "might",
+      "en": "Try with all your might to lift the heavy tire.",
+      "example": "optimism [aptemizem]",
+      "unit": 30,
+      "id": "30-11",
+      "fa": "Try with all your might to lift the heavy tire."
+    },
+    {
+      "word": "optimism",
+      "en": "The mother had optimism about her children’s futures.",
+      "example": "proficient (orarifont]",
+      "unit": 30,
+      "id": "30-12",
+      "fa": "The mother had optimism about her children’s futures."
+    },
+    {
+      "word": "proficient",
+      "en": "Secretaries are proficient at typing quickly.",
+      "example": "raft [ref]",
+      "unit": 30,
+      "id": "30-13",
+      "fa": "Secretaries are proficient at typing quickly."
+    },
+    {
+      "word": "raft",
+      "en": "He sailed across the Pacific Ocean on a raft.",
+      "example": "ridge [ridz)",
+      "unit": 30,
+      "id": "30-14",
+      "fa": "He sailed across the Pacific Ocean on a raft."
+    },
+    {
+      "word": "ridge",
+      "en": "The brown bear walked along the edge of the mountain ridge.",
+      "example": "shoulder (juicer)",
+      "unit": 30,
+      "id": "30-15",
+      "fa": "The brown bear walked along the edge of the mountain ridge."
+    },
+    {
+      "word": "shoulder",
+      "en": "He carried his bike on his shoulder.",
+      "example": "shove [jv",
+      "unit": 30,
+      "id": "30-16",
+      "fa": "He carried his bike on his shoulder."
+    },
+    {
+      "word": "shove",
+      "en": "She shoved him out of the way.",
+      "example": "| SPOUSE [spaus]",
+      "unit": 30,
+      "id": "30-17",
+      "fa": "She shoved him out of the way."
+    },
+    {
+      "word": "spouse",
+      "en": "| live in a home with my spouse and our two children.",
+      "example": "thrust (Orast]",
+      "unit": 30,
+      "id": "30-18",
+      "fa": "| live in a home with my spouse and our two children."
+    },
+    {
+      "word": "thrust",
+      "en": "The boxer thrust his fist into the punching bag.",
+      "example": "tolerate {talorcit)",
+      "unit": 30,
+      "id": "30-19",
+      "fa": "The boxer thrust his fist into the punching bag."
+    },
+    {
+      "word": "tolerate",
+      "en": "When you are in a hurry, it can be hard to tolerate traffic signals.",
+      "example": "",
+      "unit": 30,
+      "id": "30-20",
+      "fa": "When you are in a hurry, it can be hard to tolerate traffic signals."
     }
   ]
 });
