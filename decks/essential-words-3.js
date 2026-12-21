@@ -92,7 +92,6 @@ window.VOCAB_DECKS.push({
     [
       30
     ],
-    []
   ],
   "words": [
     {
